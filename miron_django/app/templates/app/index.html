@@ -1,0 +1,95 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+{% load static %}
+
+<div class="wrapper">
+    <!-- Слайдер-Карусель вместо старого хедера -->
+    <!-- Слайдер-Карусель для Bootstrap 3 -->
+    <div id="sportsCarousel" class="carousel slide shadow mb-5" data-ride="carousel" data-interval="4000" style="margin-bottom: 40px; border-radius: 8px; overflow: hidden;">
+        <!-- Точки переключения внизу -->
+        <ol class="carousel-indicators">
+            <li data-target="#sportsCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#sportsCarousel" data-slide-to="1"></li>
+            <li data-target="#sportsCarousel" data-slide-to="2"></li>
+        </ol>
+
+        <!-- Слайды карусели -->
+        <div class="carousel-inner" role="listbox" style="max-height: 350px; background: #222;">
+            <!-- Слайд 1 (Обувь) -->
+            <div class="item active">
+                <img src="{% static 'app/content/shoes.png' %}" alt="Обувь" style="width: 100%; height: 350px; object-fit: cover; opacity: 0.5;">
+                <div class="carousel-caption" style="padding-bottom: 40px;">
+                    <h2 style="font-size: 2.5em; font-weight: bold; color: #fff; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); margin-bottom: 5px;">Магазин «Энергия»</h2>
+                    <p style="font-size: 1.3em; font-style: italic; color: #ffb100; margin-bottom: 15px;">Ваш успех начинается с правильной экипировки!</p>
+                    <a href="{% url 'about' %}" class="btn btn-warning font-weight-bold" style="background-color: #ffb100; border-color: #ffb100; color: #000;">О магазине</a>
+                </div>
+            </div>
+
+            <!-- Слайд 2 (Инвентарь) -->
+            <div class="item">
+                <img src="{% static 'app/content/equipment.jpg' %}" alt="Инвентарь" style="width: 100%; height: 350px; object-fit: cover; opacity: 0.5;">
+                <div class="carousel-caption" style="padding-bottom: 40px;">
+                    <h2 style="font-size: 2.5em; font-weight: bold; color: #fff; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); margin-bottom: 5px;">Тренажеры и инвентарь</h2>
+                    <p style="font-size: 1.3em; color: #fff; margin-bottom: 15px;">Всё для домашних тренировок и профессиональных залов.</p>
+                    <a href="{% url 'blog' %}" class="btn btn-warning font-weight-bold" style="background-color: #ffb100; border-color: #ffb100; color: #000;">Читать наш Блог</a>
+                </div>
+            </div>
+
+            <!-- Слайд 3 (Питание) -->
+            <div class="item">
+                <img src="{% static 'app/content/nutrition.jpg' %}" alt="Питание" style="width: 100%; height: 350px; object-fit: cover; opacity: 0.5;">
+                <div class="carousel-caption" style="padding-bottom: 40px;">
+                    <h2 style="font-size: 2.5em; font-weight: bold; color: #fff; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); margin-bottom: 5px;">Спортивное питание</h2>
+                    <p style="font-size: 1.3em; color: #fff; margin-bottom: 15px;">Энергетические батончики, протеин и витамины.</p>
+                    <a href="{% url 'links' %}" class="btn btn-warning font-weight-bold" style="background-color: #ffb100; border-color: #ffb100; color: #000;">Полезные ресурсы</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Стрелочки Влево / Вправо -->
+        <a class="left carousel-control" href="#sportsCarousel" role="button" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+            <span class="sr-only">Предыдущий</span>
+        </a>
+        <a class="right carousel-control" href="#sportsCarousel" role="button" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+            <span class="sr-only">Следующий</span>
+        </a>
+    </div>
+
+
+    <!-- Популярные категории (Ваш оригинальный код без изменений) -->
+    <main style="margin-top: 30px;">
+        <h2 style="text-align: center; margin-bottom: 30px; font-family: 'Georgia', serif; color: #1e3c72;">Популярные категории</h2>
+
+        <div style="display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
+            <!-- Категория 1 -->
+            <div class="hover-shadow" style="flex: 1; min-width: 250px; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; text-align: center; background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                <img src="{% static 'app/content/shoes.png' %}" alt="Обувь" style="width: 100%; height: 200px; object-fit: cover;">
+                <h3 style="margin: 15px 0; color: #1e3c72;">Спортивная обувь</h3>
+                <p style="padding: 0 10px 15px; color: #666;">Кроссовки для бега, фитнеса и командных видов спорта.</p>
+            </div>
+
+            <!-- Категория 2 -->
+            <div class="hover-shadow" style="flex: 1; min-width: 250px; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; text-align: center; background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                <img src="{% static 'app/content/equipment.jpg' %}" alt="Инвентарь" style="width: 100%; height: 200px; object-fit: cover;">
+                <h3 style="margin: 15px 0; color: #1e3c72;">Тренажеры и инвентарь</h3>
+                <p style="padding: 0 10px 15px; color: #666;">Всё для домашних тренировок и профессиональных залов.</p>
+            </div>
+
+            <!-- Категория 3 -->
+            <div class="hover-shadow" style="flex: 1; min-width: 250px; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; text-align: center; background: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                <img src="{% static 'app/content/nutrition.jpg' %}" alt="Питание" style="width: 100%; height: 200px; object-fit: cover;">
+                <h3 style="margin: 15px 0; color: #1e3c72;">Спортивное питание</h3>
+                <p style="padding: 0 10px 15px; color: #666;">Энергетические батончики, протеин и витаминные комплексы.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer style="margin-top: 50px;">
+        <hr>
+        <p style="text-align: center; font-size: 0.9em;">&copy; {{ year }} Спорт-Энергия. Все права защищены.</p>
+    </footer>
+</div>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "app/layout.html" %}
+{% load static %}
+
+{% block content %} <!-- ОН ДОЛЖЕН БЫТЬ ТОЛЬКО ОДИН ЗДЕСЬ -->
+<div class="container my-5" style="margin-top: 30px;">
+    <h2 class="text-primary font-weight-bold text-center mb-5" style="color: #1e3c72; font-family: 'Georgia', serif;">Спортивные видео-уроки</h2>
+
+    <div class="row">
+        <!-- Видео 1 -->
+        <div class="col-md-6 mb-4">
+            <div class="thumbnail p-3 shadow-sm text-center" style="background: #fff; border: 1px solid #ccc; border-radius: 8px;">
+                <h4 class="font-weight-bold text-dark mb-3" style="color: #1e3c72;">Мотивирующие видео</h4>
+                <video width="100%" height="auto" controls poster="{% static 'app/content/first.jfif' %}" style="border-radius: 6px; background: #000; max-height: 300px; object-fit: cover;">
+                    <source src="/media/video1.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает воспроизведение video.
+                </video>
+                <p class="text-muted mt-2 small" style="margin-top: 10px;">Разминка суставов.</p>
+            </div>
+        </div>
+
+        <!-- Видео 2 -->
+        <div class="col-md-6 mb-4">
+            <div class="thumbnail p-3 shadow-sm text-center" style="background: #fff; border: 1px solid #ccc; border-radius: 8px;">
+                <h4 class="font-weight-bold text-dark mb-3" style="color: #1e3c72;">Правильная техника бега</h4>
+                <video width="100%" height="auto" controls poster="{% static 'app/content/2.jfif' %}" style="border-radius: 6px; background: #000; max-height: 300px; object-fit: cover;">
+                    <source src="/media/video2.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает воспроизведение video.
+                </video>
+                <p class="text-muted mt-2 small" style="margin-top: 10px;">бег</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %} <!-- ТОЛЬКО ОДИН ЗДЕСЬ -->

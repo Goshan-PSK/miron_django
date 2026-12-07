@@ -1,0 +1,119 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+
+<h2>Обратная связь</h2>
+<hr>
+
+<form method="post">
+    {% csrf_token %}
+
+    {% if form.errors %}
+    <div style="color: red; margin-bottom: 15px;">
+        <strong>Пожалуйста, исправьте ошибки:</strong>
+        {{ form.errors }}
+    </div>
+    {% endif %}
+
+    {% if data %}
+    <h3>Спасибо за ваш отзыв!</h3>
+
+    <ul>
+        <li><strong>Имя:</strong> {{ data.name }}</li>
+        <li><strong>Email:</strong> {{ data.email }}</li>
+        <li><strong>Оценка:</strong> {{ data.rating }}</li>
+        <li><strong>Понравилось:</strong> {{ data.sections|join:", " }}</li>
+        <li><strong>Частота посещений:</strong> {{ data.visit_frequency }}</li>
+        <li><strong>Пожелания:</strong> {{ data.comments }}</li>
+    </ul>
+    {% else %}
+    <form method="post">
+        {% csrf_token %}
+
+        <div class="form-group">
+            {{ form.name.label_tag }}
+            {{ form.name }}
+        </div>
+
+        <br>
+
+        <div class="form-group">
+            {{ form.email.label_tag }}
+            {{ form.email }}
+        </div>
+
+        <br>
+
+        <div class="form-group">
+            <label>{{ form.rating.label }}</label>
+            {{ form.rating }}
+        </div>
+
+        <br>
+
+        <div class="form-group">
+            <label>{{ form.sections.label }}</label>
+            {{ form.sections }}
+        </div>
+
+        <br>
+
+        <div class="form-group">
+            {{ form.visit_frequency.label_tag }}
+            {{ form.visit_frequency }}
+        </div>
+
+        <br>
+
+        <div class="form-group">
+            {{ form.comments.label_tag }}
+            {{ form.comments }}
+        </div>
+
+        <br>
+
+        <button type="submit" class="btn btn-primary">
+            Отправить отзыв
+        </button>
+    </form>
+    {% endif %}
+
+    <hr>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // КНОПКА ОТПРАВКИ
+            const submitButton = document.querySelector("button[type='submit']");
+
+            if (submitButton) {
+                submitButton.addEventListener("mouseover", function () {
+                    submitButton.style.color = "yellow";
+                });
+
+                submitButton.addEventListener("mouseout", function () {
+                    submitButton.style.color = "white";
+                });
+            }
+
+            // ВСЕ ПОЛЯ ВВОДА
+            const fields = document.querySelectorAll("input, textarea, select");
+
+            fields.forEach(function (field) {
+
+                // При выборе поля
+                field.addEventListener("focus", function () {
+                    field.style.backgroundColor = "#dff0ff";
+                });
+
+                // При выходе из поля
+                field.addEventListener("blur", function () {
+                    field.style.backgroundColor = "white";
+                });
+
+            });
+
+        });
+    </script>
+
+    {% endblock %}

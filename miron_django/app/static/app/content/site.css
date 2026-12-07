@@ -1,0 +1,151 @@
+body {
+    padding-top: 300px;
+    padding-bottom: 20px;
+}
+
+/* Set padding to keep content from hitting the edges */
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Set width on the form input elements since they're 100% wide by default */
+input,
+select,
+textarea {
+    max-width: 280px;
+}
+
+/* styles for validation helpers */
+.field-validation-error {
+    color: #b94a48;
+}
+
+.field-validation-valid {
+    display: none;
+}
+
+input.input-validation-error {
+    border: 1px solid #b94a48;
+}
+
+input[type="checkbox"].input-validation-error {
+    border: 0 none;
+}
+
+.validation-summary-errors {
+    color: #b94a48;
+}
+
+.validation-summary-valid {
+    display: none;
+}
+
+/* 1. Меню сайта (навигационная панель) */
+.navbar {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%) !important;
+    border-bottom: 3px solid #ffb100;
+}
+
+    .navbar .nav-link {
+        color: #ffffff !important;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+        .navbar .nav-link:hover {
+            color: #ffb100 !important;
+        }
+
+/* 2. Оформление заголовков */
+h1, h2, h3, .display-4 {
+    font-family: 'Georgia', serif;
+    letter-spacing: -0.5px;
+}
+
+.card-title {
+    color: #1e3c72 !important;
+}
+
+/* 3. Оформление обычных текстов */
+.card-text {
+    font-size: 0.95rem;
+    color: #555555;
+}
+
+.lead-text {
+    font-family: 'Arial', sans-serif;
+    font-size: 1.15rem;
+}
+
+/* 4. Оформление гиперссылок */
+a.text-secondary:hover {
+    color: #1e3c72 !important;
+    text-decoration: underline !important;
+}
+
+.btn-outline-primary {
+    border-color: #1e3c72;
+    color: #1e3c72;
+}
+
+    .btn-outline-primary:hover {
+        background-color: #1e3c72;
+        border-color: #1e3c72;
+    }
+
+/* 5. Оформление таблиц (на случай их вывода в будущем) */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+    .table thead th {
+        background-color: #1e3c72 !important;
+        color: #fff !important;
+    }
+
+/* 6. Оформление карточек и изображений блога */
+.hover-shadow {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .hover-shadow:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    }
+
+
+/* Индивидуальное оформление комментариев */
+.custom-comment-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    border-left: 4px solid #1e3c72 !important; /* Синяя полоса под стиль Sports Zone */
+    transition: background-color 0.2s ease;
+}
+
+    .custom-comment-card:hover {
+        background-color: #f8f9fa;
+    }
+
+.border-primary-custom {
+    border-left: 2px solid #ffb100 !important; /* Золотистый разделитель для текста комментария */
+}
+
+.comment-list .card-text {
+    font-size: 0.95rem;
+    color: #333333 !important;
+}
+
+.btn-primary {
+    background-color: #1e3c72;
+    border-color: #1e3c72;
+}
+
+    .btn-primary:hover {
+        background-color: #2a5298;
+        border-color: #2a5298;
+    }

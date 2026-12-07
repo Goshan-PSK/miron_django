@@ -1,0 +1,47 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<div class="container my-5" style="max-width: 900px;">
+    <!-- Главный баннер страницы -->
+    <div class="p-5 mb-4 bg-light rounded-3 shadow-sm border-start border-primary border-5">
+        <div class="container-fluid py-2">
+            <h1 class="display-5 font-weight-bold text-dark mb-3">О магазине SPORTS ZONE</h1>
+            <p class="col-md-10 fs-4 text-muted">Добро пожаловать в SPORTS ZONE — ваш надежный проводник в мире профессионального спорта и активного образа жизни!</p>
+        </div>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="row mt-5">
+        <div class="col-md-8">
+            <h2 class="text-primary mb-4">Наша миссия</h2>
+            <p class="lead text-justify" style="line-height: 1.7;">
+                Мы верим, что спорт доступен каждому. Наша цель — обеспечить как начинающих любителей, так и профессиональных атлетов высококачественной экипировкой, надежными тренажерами и правильным спортивным питанием для достижения максимальных результатов.
+            </p>
+            <p class="text-muted">
+                Мы тщательно отбираем каждый товар, представленный в нашем каталоге, сотрудничая только с проверенными мировыми брендами.
+            </p>
+
+            <h2 class="text-primary mt-5 mb-4">Почему выбирают нас?</h2>
+            <ul class="list-unstyled">
+                <li class="mb-3"><i class="fa fa-check text-success mr-2"></i> <strong>Только оригинал:</strong> 100% гарантия качества на всю продукцию.</li>
+                <li class="mb-3"><i class="fa fa-check text-success mr-2"></i> <strong>Профессиональный подбор:</strong> Наши консультанты — действующие спортсмены.</li>
+                <li class="mb-3"><i class="fa fa-check text-success mr-2"></i> <strong>Быстрая доставка:</strong> Доставляем заказы в кратчайшие сроки с заботой о каждом клиенте.</li>
+            </ul>
+        </div>
+
+        <!-- Боковая карточка с контактами/информацией -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm bg-primary text-white p-3 mb-4" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%) !important;">
+                <div class="card-body">
+                    <h3 class="card-title h5 text-white font-weight-bold mb-3">Наш клуб</h3>
+                    <p class="card-text small">📍 г. Москва, ул. Спортивная, д. 10</p>
+                    <p class="card-text small">📞 8 (800) 555-35-35</p>
+                    <p class="card-text small">✉️ info@sportszone.ru</p>
+                    <hr class="bg-white opacity-25">
+                    <p class="card-text small mb-0">Режим работы:<br>Ежедневно с 09:00 до 21:00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

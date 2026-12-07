@@ -1,0 +1,61 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+{% load static %}
+
+<div class="wrapper">
+    <header>
+        <h1>Спорттовары «Энергия»</h1>
+        <p style="text-align: center;"><i>Наши официальные партнеры и проверенные бренды</i></p>
+        <hr>
+    </header>
+
+    <main>
+        <section class="content-block">
+            <h2>Полезные ресурсы и бренды</h2>
+            <p style="text-align: center; margin-bottom: 30px;">
+                Мы сотрудничаем только с ведущими мировыми производителями спортивной экипировки и инвентаря.
+            </p>
+
+            <!-- Бренд 1 -->
+            <div style="margin-bottom: 40px; padding: 15px; border-bottom: 1px dashed #ccc;">
+                <div style="text-align: center; margin-bottom: 15px;">
+                    <a href="https://adidas.ru" target="_blank">
+                        <img src="{% static 'app/content/adidas-logo.png' %}" alt="Adidas" style="height: 80px; width: auto; object-fit: contain;" />
+                    </a>
+                </div>
+                <p style="text-align: center;"><b>Adidas</b> — легендарный немецкий концерн, выпускающий профессиональную спортивную обувь, одежду и инвентарь для любых видов спорта.</p>
+            </div>
+
+            <!-- Бренд 2 -->
+            <div style="margin-bottom: 40px; padding: 15px; border-bottom: 1px dashed #ccc;">
+                <div style="text-align: center; margin-bottom: 15px;">
+                     <a href="https://nike.com" target="_blank">
+                        <img src="{% static 'app/content/nike-logo.png' %}" alt="Nike" style="height: 80px; width: auto; object-fit: contain;" />
+                    </a>
+                </div>
+                <p style="text-align: center;"><b>Nike</b> — мировой лидер в сфере спортивных инноваций. Кроссовки и экипировка для бега, фитнеса и командных игр высшего качества.</p>
+            </div>
+
+            <!-- Бренд 3 -->
+            <div style="margin-bottom: 40px; padding: 15px;">
+                <div style="text-align: center; margin-bottom: 15px;">
+                    <a href="https://puma.com" target="_blank">
+                        <img src="{% static 'app/content/puma-logo.png' %}" alt="Puma" style="height: 80px; width: auto; object-fit: contain;" />
+                    </a>
+                </div>
+                <p style="text-align: center;"><b>Puma</b> — один из старейших спортивных брендов. Сочетает в себе передовые технологии для тренировок и яркий уличный стиль.</p>
+            </div>
+
+            <p style="text-align: center; margin-top: 40px;">
+                <a href="{% url 'about' %}" class="nav-link">Вернуться на страницу «О нас»</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p style="text-align: center; font-size: 0.9em;">&copy; {{ year }} Спорт-Энергия. Все права защищены.</p>
+    </footer>
+</div>
+{% endblock %}

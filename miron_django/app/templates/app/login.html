@@ -1,0 +1,30 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+
+<h2>Вход на сайт</h2>
+<hr>
+
+<form method="post">
+    {% csrf_token %}
+
+    <div class="form-group">
+        <label>Имя пользователя</label>
+        {{ form.username }}
+    </div>
+
+    <br>
+
+    <div class="form-group">
+        <label>Пароль</label>
+        {{ form.password }}
+    </div>
+
+    <br>
+
+    <button type="submit" class="btn btn-success">
+        Войти
+    </button>
+</form>
+
+{% endblock %}

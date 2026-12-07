@@ -1,0 +1,39 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+{% load static %}
+
+<div class="wrapper">
+    <header>
+        <h1>Контакты «Энергия»</h1>
+        <p style="text-align: center;"><i>Ждем вас в нашем экипировочном центре!</i></p>
+        <hr>
+    </header>
+
+    <main style="display: flex; gap: 30px; margin-top: 20px; flex-wrap: wrap;">
+        <!-- Текстовый блок -->
+        <div style="flex: 1; min-width: 300px;">
+            <h2>Наш адрес:</h2>
+            <p>г. Москва, ул. Спортивная, д. 10, корпус 2</p>
+
+            <h2>График работы:</h2>
+            <p>Ежедневно: с 09:00 до 21:00 (без перерывов и выходных)</p>
+
+            <h2>Связаться с нами:</h2>
+            <p><b>Телефон:</b> +7 (495) 123-45-67</p>
+            <p><b>Email:</b> info@sport-energy.ru</p>
+        </div>
+
+        <!-- Блок с изображением магазина -->
+        <div style="flex: 1; min-width: 300px; text-align: center;">
+            <img src="{% static 'app/content/store.png' %}" alt="Наш магазин" style="width: 100%; max-width: 450px; border-radius: 8px; border: 1px solid #ccc; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        </div>
+    </main>
+
+    <footer style="margin-top: 50px;">
+        <hr>
+        <p style="text-align: center; font-size: 0.9em;">&copy; {{ year }} Спорт-Энергия. Все права защищены.</p>
+    </footer>
+</div>
+
+{% endblock %}

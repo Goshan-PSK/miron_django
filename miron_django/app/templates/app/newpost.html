@@ -1,0 +1,13 @@
+{% extends "app/layout.html" %}
+
+{% block content %}
+<div class="container my-5" style="max-width: 700px; margin-top: 30px;">
+    <h2 class="text-primary font-weight-bold mb-4">Добавление новой статьи блога</h2>
+
+    <form method="post" enctype="multipart/form-data" class="bg-white p-4 rounded shadow-sm border">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-success btn-block font-weight-bold" style="background-color: #5cb85c; margin-top: 20px;">Опубликовать статью</button>
+    </form>
+</div>
+{% endblock %}
